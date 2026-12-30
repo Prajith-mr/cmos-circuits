@@ -1,0 +1,12 @@
+# Ignore everything
+*
+
+
+# Allow .gitignore itself
+!.gitignore
+
+# Allow directories
+!*/
+
+# Allow specific extensions
+!*.v
